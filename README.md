@@ -1,6 +1,6 @@
 # HamzaAwan
 # 💫 About Me:
-I'm currently studying as a Bs Computr science Student. I've big interest in problem solving. So, along with my study, I'm mastering Data Structure & Algorithm And I'm practicing very concept on my Leetcode Account.
+BSCS student | Full Stack Learner | DSA Enthusiast | Active LeetCode problem solver
 
 
 ## 🌐 Socials:
